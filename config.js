@@ -34,7 +34,7 @@ window.QUIZ_CONFIG = {
   // "snapshot" — сторінка читає лише data/*.csv (їх оновлює GitHub Action)
   // Анонімна статистика: URL веб-застосунку Google Apps Script (scripts/apps-script/README.md).
   // Порожньо — квіз нічого не надсилає. Потік задається в посиланні: …/?stream=2
-  statsUrl: "",
+  statsUrl: "https://rd-quiz-hub.vercel.app/api/stats?quiz=quiz_UA_HARDWARE-DESIGN-ENGINEERING_BARABASH",
 
   source: "live",
 
